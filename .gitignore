@@ -1,0 +1,70 @@
+# ---- Large / generated data (do not commit) ----
+data/**
+!data/.gitkeep
+
+# ---- Python environment & cache ----
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Environment secrets ----
+.env
+*.env.local
+
+# ---- DuckDB / databases ----
+*.duckdb
+*.db
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- IDE / OS ----
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Generated outputs (regenerate via pipeline) ----
+outputs/figures/*.html
+outputs/figures/*.png
+outputs/tables/*.csv
+outputs/tables/*.json
+!outputs/figures/.gitkeep
+!outputs/tables/.gitkeep
+
+# Keep PDF reports for submission
+# outputs/*.pdf  (intentionally NOT ignored)
+
+# ---- ML / NLP artifacts ----
+models/
+chroma_db/
+data/processed/chroma_reviews/
+*.pkl
+*.joblib
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- dbt ----
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# ---- Great Expectations ----
+great_expectations/uncommitted/
+
+# ---- Report build temp ----
+docs/report/_site/
+*.aux
+*.toc

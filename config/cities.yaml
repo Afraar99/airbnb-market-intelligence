@@ -1,0 +1,20 @@
+# Inside Airbnb city configuration — single-city focus: London
+# URL pattern: http://data.insideairbnb.com/{country}/{region}/{city}/{date}/
+
+cities:
+  london:
+    display_name: "London"
+    country: "united-kingdom"
+    region: "england"
+    slug: "london"
+    scrape_date: "2025-09-14"
+    currency: "GBP"
+    centre_lat: 51.5074
+    centre_lon: -0.1278
+
+files:
+  - listings.csv.gz
+  - calendar.csv.gz
+  - reviews.csv.gz
+  - neighbourhoods.csv
+  - neighbourhoods.geojson

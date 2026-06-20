@@ -1,0 +1,2 @@
+# Data directory — contents gitignored; run pipeline to populate.
+# python -m src.pipeline.run_city --city london
